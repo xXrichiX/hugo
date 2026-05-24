@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>My New Hugo Project</title>
+    <link>https://example.org/</link>
+    <description>Recent content on My New Hugo Project</description>
+    <generator>Hugo</generator>
+    <language>en-us</language>
+    <lastBuildDate>Sat, 23 May 2026 22:23:40 -0600</lastBuildDate>
+    <atom:link href="https://example.org/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Mi Primer Post con Hugo y Ananke</title>
+      <link>https://example.org/posts/mi-primer-post/</link>
+      <pubDate>Sat, 23 May 2026 22:23:40 -0600</pubDate>
+      <guid>https://example.org/posts/mi-primer-post/</guid>
+      <description>&lt;h1 id=&#34;hola-mundo-desde-mi-sitio-estático-&#34;&gt;¡Hola Mundo desde mi sitio estático! 🚀&lt;/h1&gt;&#xA;&lt;p&gt;Bienvenidos a la documentación de mi primera experiencia utilizando &lt;strong&gt;Hugo&lt;/strong&gt;, uno de los generadores de sitios estáticos más rápidos y populares del desarrollo web moderno.&lt;/p&gt;&#xA;&lt;p&gt;Esta página ha sido generada de manera completamente estática utilizando archivos planos, lo que garantiza una velocidad de carga óptima y máxima seguridad.&lt;/p&gt;&#xA;&lt;hr&gt;&#xA;&lt;h2 id=&#34;-tecnologías-y-entorno-utilizados&#34;&gt;🛠️ Tecnologías y Entorno Utilizados&lt;/h2&gt;&#xA;&lt;p&gt;Para el desarrollo y despliegue de este sitio, implementamos el siguiente stack tecnológico:&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
